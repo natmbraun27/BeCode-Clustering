@@ -32,7 +32,7 @@ plt.xlabel("Number of Clusters")
 plt.ylabel("SSE")
 plt.show()
 
-kmeans = KMeans(init="random", n_clusters=4, n_init=10, random_state=1)
+kmeans = KMeans(init="random", n_clusters=1, n_init=10, random_state=1)
 kmeans.fit(reduced_data)
 
 plt.scatter(reduced_data[:,0], reduced_data[:,1], c=kmeans.labels_)
